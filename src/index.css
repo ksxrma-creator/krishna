@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;505;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-bg: #0c0c0e;
+  --color-brand-surface: #16161a;
+  --color-brand-input: #222227;
+  --color-brand-border: #2e2e36;
+}
+
+/* CUSTOM CORE UTILITIES */
+@layer utilities {
+  .comic-sans-mode * {
+    font-family: 'Comic Sans MS', 'Comic Sans', cursive, sans-serif !important;
+  }
+
+  .pop-mode {
+    animation: rainbowShift 3s infinite linear !important;
+  }
+
+  .bg-dotted-grid {
+    background-image: radial-gradient(#2e2e36 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+  }
+}
+
+/* RAINBOW FEEDBACK ANIMATION */
+@keyframes rainbowShift {
+  0% { background-color: #ff3366; color: #000; }
+  16% { background-color: #ff9933; color: #000; }
+  33% { background-color: #ffff33; color: #000; }
+  50% { background-color: #33cc66; color: #000; }
+  66% { background-color: #3399ff; color: #000; }
+  83% { background-color: #9933ff; color: #000; }
+  100% { background-color: #ff3366; color: #000; }
+}
+
+/* CUSTOM SCROLLBARS FOR CLEAN SURFACE DESIGNS */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+

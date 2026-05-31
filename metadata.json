@@ -1,0 +1,6 @@
+{
+  "name": "Designer Browser Workspace",
+  "description": "An interactive designer browser playground with responsive viewports, template demos, design helpers, and funny client-feedback simulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
